@@ -1,87 +1,175 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#dc2626">
-  <meta name="description" content="Learn to build real-world software with Chai aur Code — courses, cohorts, free resources and a developer community.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A modern University of Karachi portal website concept.">
+  <meta name="theme-color" content="#004d25">
+  <title>University of Karachi | Knowledge, Excellence, Progress</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Merriweather:wght@700;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
-  <script src="https://unpkg.com/lucide@latest"></script>
-  <title>Chai aur Code — Developer Educator</title>
 </head>
 <body>
-<div class="site" id="top">
-  <header class="nav-wrap">
-    <nav class="nav container" aria-label="Main navigation">
-      <a class="brand" href="#top" aria-label="Chai aur Code home"><span class="brand-mark">c<span>.</span></span><span>chai<span class="brand-muted">aur</span>code</span></a>
-      <div class="nav-links">
-        <a href="#courses">Courses</a><a href="#youtube">YouTube</a><a href="#cohort">Cohort</a><a href="#freeapi">Free API</a><a href="#about">About</a>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="utility-bar">
+    <div class="container utility-inner">
+      <div class="utility-links">
+        <a href="#webmail">Webmail</a><a href="#student-portal">Student Portal</a>
+        <a href="#faculty-portal">Faculty Portal</a><a href="#downloads">Downloads</a><a href="#contact">Contact Us</a>
       </div>
-      <div class="nav-actions">
-        <a class="button button-small button-primary nav-cta" href="#cohort">Join Cohort <i data-lucide="arrow-up-right"></i></a>
-        <button class="icon-button theme-toggle" id="themeToggle" aria-label="Switch to light mode"><i data-lucide="sun"></i></button>
-        <button class="icon-button mobile-menu" id="mobileMenu" aria-label="Open menu" aria-expanded="false"><i data-lucide="menu"></i></button>
+      <form class="site-search" role="search" id="siteSearch">
+        <label class="sr-only" for="siteSearchInput">Search this website</label>
+        <input id="siteSearchInput" type="search" placeholder="Search the website…">
+        <button type="submit" aria-label="Submit search">⌕</button>
+      </form>
+    </div>
+  </div>
+
+  <header class="brand-header">
+    <div class="container brand-inner">
+      <a class="brand" href="#" aria-label="University of Karachi home">
+        <span class="crest" aria-hidden="true"><span>UoK</span><small>1951</small></span>
+        <span class="brand-copy"><strong>University of Karachi</strong><small>جامعہ کراچی</small><em>Knowledge • Excellence • Progress</em></span>
+      </a>
+      <div class="brand-highlights">
+        <span class="highlight"><b>Admissions</b><small>Explore opportunities</small></span>
+        <span class="highlight gold"><b>HEC Recognized</b><small>Public sector university</small></span>
       </div>
-      <div class="mobile-nav" id="mobileNav" hidden>
-        <a href="#courses">Courses</a><a href="#youtube">YouTube</a><a href="#cohort">Cohort</a><a href="#freeapi">Free API</a><a href="#about">About</a>
-        <a class="button button-primary" href="#cohort">Join Cohort <i data-lucide="arrow-up-right"></i></a>
-      </div>
-    </nav>
+    </div>
   </header>
 
-  <main>
-    <section class="hero container">
-      <div class="hero-copy reveal">
-        <div class="hero-badge"><i data-lucide="coffee"></i> CHAI AUR CODE <span>•</span> EDUCATOR &amp; ENGINEER</div>
-        <h1>Build skills.<br><span>Ship things.</span><br>Stay curious.</h1>
-        <p class="hero-lede">Helping developers write production-grade code, one cup of chai at a time.</p>
-        <p class="hero-description">I'm Hitesh — engineer, educator and lifelong learner. I turn complex ideas into practical skills you can use to build real products.</p>
-        <div class="hero-buttons"><a class="button button-primary" href="#courses">Explore courses <i data-lucide="arrow-up-right"></i></a><a class="button button-secondary" href="#youtube"><span class="play-icon"><i data-lucide="play"></i></span> Watch on YouTube</a></div>
-        <div class="hero-footnote"><div class="avatar-stack"><span>H</span><span>C</span><span>+</span></div><span>Learning in public with <b>1.5M+ developers</b></span></div>
+  <nav class="main-nav" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <button class="mobile-toggle" id="mobileToggle" aria-expanded="false" aria-controls="navMenu"><span></span><span></span><span></span><b class="sr-only">Toggle navigation</b></button>
+      <ul class="nav-menu" id="navMenu">
+        <li><a class="active" href="#">Home</a></li>
+        <li class="has-dropdown"><button aria-expanded="false">About <span>⌄</span></button>
+          <ul class="dropdown"><li><a href="#about">History</a></li><li><a href="#about">Vision &amp; Mission</a></li><li><a href="#vc">Vice Chancellor</a></li><li><a href="#about">Administration</a></li><li><a href="#about">Syndicate</a></li></ul>
+        </li>
+        <li class="has-dropdown"><button aria-expanded="false">Admissions <span>⌄</span></button>
+          <ul class="dropdown"><li><a href="#quick-access">Undergraduate</a></li><li><a href="#quick-access">Postgraduate</a></li><li><a href="#quick-access">Fee Structure</a></li><li><a href="#events">Schedules</a></li><li><a href="#news">Merit Lists</a></li></ul>
+        </li>
+        <li class="has-dropdown"><button aria-expanded="false">Faculties &amp; Departments <span>⌄</span></button>
+          <ul class="dropdown wide"><li><a href="#faculties">Science</a></li><li><a href="#faculties">Arts &amp; Social Sciences</a></li><li><a href="#faculties">Management &amp; Administrative Sciences</a></li><li><a href="#faculties">Pharmacy</a></li><li><a href="#faculties">Islamic Studies</a></li><li><a href="#faculties">Law</a></li><li><a href="#faculties">Education</a></li><li><a href="#faculties">Engineering</a></li></ul>
+        </li>
+        <li class="has-dropdown"><button aria-expanded="false">Examinations <span>⌄</span></button>
+          <ul class="dropdown"><li><a href="#quick-access">Results</a></li><li><a href="#events">Datesheets</a></li><li><a href="#quick-access">Transcripts</a></li><li><a href="#quick-access">Degree Verification</a></li></ul>
+        </li>
+        <li class="has-dropdown"><button aria-expanded="false">Research <span>⌄</span></button>
+          <ul class="dropdown"><li><a href="#faculties">ORIC</a></li><li><a href="#news">Journals</a></li><li><a href="#about">QEC</a></li><li><a href="#quick-access">Library</a></li></ul>
+        </li>
+        <li class="has-dropdown"><button aria-expanded="false">Campus Life <span>⌄</span></button>
+          <ul class="dropdown"><li><a href="#gallery">Hostels</a></li><li><a href="#gallery">Transport</a></li><li><a href="#gallery">Societies</a></li><li><a href="#gallery">Sports</a></li><li><a href="#contact">Medical</a></li></ul>
+        </li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main">
+    <section class="hero" aria-label="University highlights">
+      <div class="hero-slides">
+        <article class="hero-slide active" style="--hero-image:url('https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=2000&q=85')">
+          <div class="container hero-content"><p class="eyebrow">A legacy of learning since 1951</p><h1>Welcome to the<br><span>University of Karachi</span></h1><p>Inspiring minds, advancing knowledge and shaping tomorrow through education and research.</p><div class="hero-actions"><a class="btn btn-gold" href="#quick-access">Apply for Admissions <span>→</span></a><a class="btn btn-outline" href="#faculties">Explore Programs</a></div></div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?auto=format&fit=crop&w=2000&q=85')">
+          <div class="container hero-content"><p class="eyebrow">A vibrant academic community</p><h1>Discover a place<br><span>to grow and excel</span></h1><p>Learn alongside a diverse community of students, scholars and changemakers.</p><div class="hero-actions"><a class="btn btn-gold" href="#faculties">Discover Faculties <span>→</span></a><a class="btn btn-outline" href="#about">Our University</a></div></div>
+        </article>
+        <article class="hero-slide" style="--hero-image:url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=2000&q=85')">
+          <div class="container hero-content"><p class="eyebrow">Research • Innovation • Impact</p><h1>Ideas that shape<br><span>the future</span></h1><p>Explore research, innovation and opportunities that make a difference.</p><div class="hero-actions"><a class="btn btn-gold" href="#news">Latest Updates <span>→</span></a><a class="btn btn-outline" href="#gallery">Campus Life</a></div></div>
+        </article>
       </div>
-      <div class="hero-visual reveal">
-        <div class="portrait-frame"><img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&amp;fit=crop&amp;w=1100&amp;q=90" alt="A collaborative software team working around a laptop"><div class="portrait-overlay"></div><div class="portrait-caption"><span class="live-dot"></span> BUILDING THE NEXT GENERATION</div><div class="portrait-name"><span>THE PERSON BEHIND THE CODE</span><strong>Curiosity is<br>the real skill.</strong></div></div>
-        <div class="float-card float-top"><span class="float-icon"><i data-lucide="youtube"></i></span><div><strong>1.5M+</strong><small>Subscribers</small></div></div>
-        <div class="float-card float-bottom"><span class="float-icon orange"><i data-lucide="globe-2"></i></span><div><strong>40+ countries</strong><small>One global community</small></div></div>
-        <div class="hero-orbit"></div>
-      </div>
-      <a class="scroll-cue" href="#impact"><span>SCROLL TO EXPLORE</span><i data-lucide="arrow-down"></i></a>
+      <div class="container hero-controls"><div class="slide-dots" aria-label="Choose slide"><button class="active" aria-label="Slide 1"></button><button aria-label="Slide 2"></button><button aria-label="Slide 3"></button></div><div><button class="slide-prev" aria-label="Previous slide">←</button><button class="slide-next" aria-label="Next slide">→</button></div></div>
     </section>
 
-    <section class="impact-section section-pad" id="impact"><div class="container"><div class="impact-top"><span class="eyebrow">THE COMMUNITY IN NUMBERS</span><span class="mono muted">01 / IMPACT</span></div><div class="metrics-grid" id="metricsGrid"></div></div></section>
+    <section class="announcement">
+      <div class="container announcement-inner"><span class="announcement-label">Announcements</span><div class="ticker-window"><div class="ticker-track"><a href="#events">Admissions information and schedules — visit the official admissions office for verified updates.</a><span>◆</span><a href="#events">Examination notices and datesheets are published through the relevant examination section.</a><span>◆</span><a href="#news">Research seminars and campus events — see the latest university news.</a></div></div><a class="all-notices" href="#events">All notices →</a></div>
+    </section>
 
-    <section class="ecosystem-section section-pad container" id="youtube">
-      <div class="section-heading reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> MORE THAN JUST VIDEOS</span><h2>A whole ecosystem to help you grow.</h2><p>Pick your path. Learn at your pace. Find your people. Everything is connected by one idea: learn by building.</p></div>
-      <div class="ecosystem-grid">
-        <article class="eco-card eco-youtube reveal"><div class="eco-card-top"><span class="eco-icon red"><i data-lucide="youtube"></i></span><span class="mono muted">01 — WATCH &amp; LEARN</span></div><div class="eco-youtube-content"><div><h3>Chai aur Code</h3><p>Honest conversations and practical coding tutorials. In English and Hindi, so learning feels close to home.</p><div class="channel-row"><span><span class="channel-dot"></span> Hindi channel</span><span><span class="channel-dot"></span> English channel</span></div><a class="text-link" href="https://www.youtube.com/@chaiaurcode" target="_blank" rel="noreferrer">Explore channels <i data-lucide="arrow-up-right"></i></a></div><div class="youtube-art"><div class="yt-play"><i data-lucide="play"></i></div><span>LEARN SOMETHING<br>NEW TODAY</span></div></div></article>
-        <article class="eco-card eco-cohort reveal" id="cohort"><div class="eco-card-top"><span class="eco-icon orange-bg"><i data-lucide="radio"></i></span><span class="status-pill"><i></i> ENROLLING NOW</span></div><h3>Learn together.<br><em>Build for real.</em></h3><p>Live cohorts with structured paths, mentor support, practical assignments and a community that keeps you moving.</p><div class="cohort-tags"><span>Web Development</span><span>GenAI</span><span>DevOps</span></div><a class="button button-primary button-small" href="https://chaicode.com" target="_blank" rel="noreferrer">Find your cohort <i data-lucide="arrow-up-right"></i></a><div class="cohort-watermark"><i data-lucide="graduation-cap"></i></div></article>
-        <article class="eco-card eco-api reveal" id="freeapi"><div class="eco-card-top"><span class="eco-icon green"><i data-lucide="code-2"></i></span><span class="mono muted">03 — BUILD &amp; EXPERIMENT</span></div><h3>FreeAPI<span class="orange-text">.app</span></h3><p>A free, open-source API playground to practice frontend and mobile integrations with real-world data.</p><div class="api-terminal"><div class="terminal-bar"><i></i><i></i><i></i><span>GET /api/v1/users</span></div><code><b>200</b> <span>{ '{ "success": true,' }</span><br><span class="indent">"data": [ ... ] }</span></code></div><a class="text-link" href="https://freeapi.app" target="_blank" rel="noreferrer">Explore the API <i data-lucide="arrow-up-right"></i></a></article>
-        <article class="eco-card eco-master reveal"><div class="eco-card-top"><span class="eco-icon purple"><i data-lucide="terminal"></i></span><span class="mono muted">04 — PRACTICE DAILY</span></div><h3>MasterJi</h3><p>Level up through focused practice, coding assignments and hands-on challenges.</p><div class="master-progress"><div class="progress-label"><span>YOUR NEXT LEVEL</span><b>Keep going ↗</b></div><div class="progress-track"><i></i></div><div class="progress-foot"><span>Consistency beats intensity.</span><span>01 / 05</span></div></div><a class="text-link" href="https://masterji.co" target="_blank" rel="noreferrer">Start practicing <i data-lucide="arrow-up-right"></i></a></article>
+    <section class="section quick-section" id="quick-access">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow green">University services</p><h2>Quick Access</h2></div><p>Frequently used academic and student services, gathered in one place.</p></div>
+        <div class="quick-grid">
+          <a class="quick-card" href="#admissions"><span class="quick-icon">✦</span><strong>Online Admissions</strong><small>Application information</small><b>Explore <span>↗</span></b></a>
+          <a class="quick-card" href="#examinations"><span class="quick-icon">▤</span><strong>Exam Results</strong><small>Results and examination updates</small><b>View details <span>↗</span></b></a>
+          <a class="quick-card" href="#downloads"><span class="quick-icon">▣</span><strong>Fee Voucher</strong><small>Fee and payment guidance</small><b>Learn more <span>↗</span></b></a>
+          <a class="quick-card" href="#library"><span class="quick-icon">▥</span><strong>Digital Library</strong><small>Research and learning resources</small><b>Visit library <span>↗</span></b></a>
+          <a class="quick-card" href="#scholarships"><span class="quick-icon">☆</span><strong>Scholarships</strong><small>Financial support information</small><b>Find support <span>↗</span></b></a>
+          <a class="quick-card" href="#calendar"><span class="quick-icon">▦</span><strong>Academic Calendar</strong><small>Important academic dates</small><b>View calendar <span>↗</span></b></a>
+        </div>
       </div>
     </section>
 
-    <section class="courses-section section-pad" id="courses"><div class="container">
-      <div class="section-heading reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> YOUR NEXT CHAPTER STARTS HERE</span><h2>Learn something. Build something.</h2><p>Curated learning paths to take you from curious beginner to confident builder.</p></div>
-      <div class="filter-row" id="courseFilters" role="tablist" aria-label="Filter courses"></div>
-      <div class="courses-grid" id="coursesGrid"></div>
-      <div class="courses-bottom"><span class="mono muted" id="courseCount"></span><a class="text-link" href="https://chaicode.com" target="_blank" rel="noreferrer">View all learning paths <i data-lucide="arrow-right"></i></a></div>
+    <section class="section vc-section" id="vc">
+      <div class="container vc-panel"><div class="vc-photo"><img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=800&q=85" alt="Portrait placeholder for the Vice Chancellor"><span>Office of the Vice Chancellor</span></div><div class="vc-copy"><p class="eyebrow gold-text">Leadership message</p><h2>Welcome to the<br>University of Karachi</h2><p class="quote-mark">“</p><p>The University of Karachi is committed to nurturing curiosity, strengthening critical thinking and creating knowledge that serves society. Our academic community brings together talented students, dedicated teachers and researchers who work toward a brighter, more inclusive future.</p><p>We invite you to explore our academic programs, research initiatives and vibrant campus community.</p><a class="text-link" href="#about">Read the university profile <span>→</span></a><small class="vc-sign">Office of the Vice Chancellor <span>University of Karachi</span></small></div></div>
+    </section>
+
+    <section class="section news-section" id="news">
+      <div class="container news-layout">
+        <div><div class="section-heading compact"><div><p class="eyebrow green">What's happening</p><h2>University News</h2></div><a class="text-link" href="#news">View all <span>→</span></a></div>
+          <div class="news-tools"><label class="sr-only" for="newsFilter">Filter news</label><input id="newsFilter" type="search" placeholder="Search university news…"></div>
+          <div class="news-grid" id="newsGrid">
+            <article class="news-card" data-search="research seminar innovation science"><img src="https://images.unsplash.com/photo-1532094349884-543bc11b234d?auto=format&fit=crop&w=900&q=80" alt="Research laboratory"><div class="news-body"><span class="date-label">12 DEC 2026</span><h3>Research and Innovation at the University</h3><p>Discover research activity, academic collaboration and innovation across the university community.</p><a href="#events">Read update →</a></div></article>
+            <article class="news-card" data-search="students academic campus orientation"><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=900&q=80" alt="Students on campus"><div class="news-body"><span class="date-label">08 DEC 2026</span><h3>Building a Connected Campus Community</h3><p>Student societies and academic departments continue to create opportunities to learn and connect.</p><a href="#gallery">Read update →</a></div></article>
+            <article class="news-card" data-search="library learning books digital"><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=900&q=80" alt="University library shelves"><div class="news-body"><span class="date-label">02 DEC 2026</span><h3>Learning Resources for Every Scholar</h3><p>Explore library services and resources that support teaching, learning and research.</p><a href="#quick-access">Read update →</a></div></article>
+          </div><p class="empty-state" id="newsEmpty" hidden>No news items match your search.</p>
+        </div>
+        <aside class="events-panel" id="events"><div class="section-heading compact"><div><p class="eyebrow gold-text">Stay informed</p><h2>Events &amp; Notices</h2></div></div>
+          <div class="event-list">
+            <a class="event-item" href="#calendar"><span class="event-date"><b>22</b><small>DEC</small></span><span class="event-info"><small class="event-type">SEMINAR</small><strong>Emerging Trends in Scientific Research</strong><small>Academic seminar • Main Campus</small></span><span class="event-arrow">→</span></a>
+            <a class="event-item" href="#calendar"><span class="event-date"><b>28</b><small>DEC</small></span><span class="event-info"><small class="event-type">ACADEMIC</small><strong>Academic Calendar Update</strong><small>Academic affairs notification</small></span><span class="event-arrow">→</span></a>
+            <a class="event-item" href="#calendar"><span class="event-date"><b>05</b><small>JAN</small></span><span class="event-info"><small class="event-type">EXAM</small><strong>Examination Notice</strong><small>Check the examination section</small></span><span class="event-arrow">→</span></a>
+            <a class="event-item" href="#calendar"><span class="event-date"><b>12</b><small>JAN</small></span><span class="event-info"><small class="event-type">WORKSHOP</small><strong>Research Skills Workshop</strong><small>Registration information</small></span><span class="event-arrow">→</span></a>
+          </div><a class="text-link event-more" href="#calendar">All events &amp; notifications →</a>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section faculties-section" id="faculties">
+      <div class="container"><div class="section-heading"><div><p class="eyebrow green">Explore academics</p><h2>Faculties &amp; Departments</h2></div><p>Discover disciplines, academic departments and pathways to knowledge.</p></div>
+        <div class="faculty-tools"><label class="sr-only" for="facultySearch">Search faculties</label><input id="facultySearch" type="search" placeholder="Search faculties or disciplines…"><span id="facultyCount">8 faculties</span></div>
+        <div class="faculty-grid" id="facultyGrid">
+          <a class="faculty-card" data-search="science physics chemistry mathematics biology" href="#departments"><span>⚛</span><strong>Faculty of Science</strong><small>Natural and applied sciences</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="arts social sciences languages history sociology" href="#departments"><span>◈</span><strong>Arts &amp; Social Sciences</strong><small>Culture, society and humanities</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="management administrative business commerce" href="#departments"><span>▥</span><strong>Management &amp; Administrative Sciences</strong><small>Business and leadership studies</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="pharmacy medicine pharmaceutical" href="#departments"><span>✚</span><strong>Faculty of Pharmacy</strong><small>Pharmaceutical education and research</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="islamic studies religion" href="#departments"><span>☼</span><strong>Islamic Studies</strong><small>Classical and contemporary scholarship</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="law legal justice" href="#departments"><span>⚖</span><strong>Faculty of Law</strong><small>Legal education and justice</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="education teaching learning" href="#departments"><span>⌂</span><strong>Faculty of Education</strong><small>Teaching, learning and development</small><b>Explore departments →</b></a>
+          <a class="faculty-card" data-search="engineering technology" href="#departments"><span>⌘</span><strong>Engineering</strong><small>Technology and applied innovation</small><b>Explore departments →</b></a>
+        </div><p class="empty-state" id="facultyEmpty" hidden>No faculties match your search.</p>
+      </div>
+    </section>
+
+    <section class="stats-section" id="about"><div class="container"><div class="stats-intro"><p class="eyebrow gold-text">Our university</p><h2>A community of knowledge<br>and possibility</h2></div><div class="stats-grid">
+      <div class="stat"><strong data-count="45000">0</strong><span>Students Enrolled</span><small>Across diverse programs</small></div>
+      <div class="stat"><strong data-count="50">0</strong><span>Academic Departments</span><small>Across multiple faculties</small></div>
+      <div class="stat"><strong data-count="900">0</strong><span>Faculty Members</span><small>Teachers and researchers</small></div>
+      <div class="stat"><strong data-count="20">0</strong><span>Research Institutes</span><small>Advancing discovery</small></div>
+    </div></div></section>
+
+    <section class="section gallery-section" id="gallery"><div class="container"><div class="section-heading"><div><p class="eyebrow green">Life at UoK</p><h2>Explore Our Campus</h2></div><p>A glimpse of the spaces, people and experiences that make university life memorable.</p></div>
+      <div class="gallery-grid">
+        <figure class="gallery-large"><img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=1100&q=85" alt="University architecture"><figcaption>Academic spaces</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=700&q=85" alt="Graduates celebrating"><figcaption>Convocation</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=700&q=85" alt="Library interior"><figcaption>Learning and discovery</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=700&q=85" alt="Students walking together"><figcaption>Campus community</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=700&q=85" alt="Collaborative learning"><figcaption>Collaboration</figcaption></figure>
+      </div>
     </div></section>
-
-    <section class="about-section section-pad container" id="about">
-      <div class="about-image-wrap reveal"><img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&amp;fit=crop&amp;w=1000&amp;q=85" alt="Mountain landscape at sunrise, representing curiosity and travel"><div class="about-image-note"><i data-lucide="coffee"></i><span>GOOD IDEAS. STRONG CHAI.<br><b>ALWAYS KEEP EXPLORING.</b></span></div><span class="image-index mono">FIELD NOTES / 001</span></div>
-      <div class="about-copy reveal"><div class="section-heading"><span class="eyebrow"><span class="eyebrow-dot"></span> A LITTLE ABOUT ME</span><h2>Engineer by training. Teacher by choice.</h2></div><p class="about-lead">I believe the best way to learn technology is to make something with it — and have fun along the way.</p><p>My journey started in engineering and cybersecurity, moved through leadership roles, and eventually brought me to teaching full-time. Along the way, I discovered that explaining a tricky concept can be just as exciting as solving the problem itself.</p><p>Today, through Chai aur Code, I share the practical lessons, detours and little breakthroughs that make a career in tech. I love good conversations, exploring new places and making intimidating topics feel approachable.</p><div class="about-values"><div><span>01</span><b>Learn in public</b></div><div><span>02</span><b>Build, don't just watch</b></div><div><span>03</span><b>Stay a student</b></div></div><a class="text-link" href="https://hiteshchoudhary.com" target="_blank" rel="noreferrer">More about Hitesh <i data-lucide="arrow-up-right"></i></a></div>
-    </section>
-
-    <section class="testimonial-section section-pad"><div class="container"><div class="testimonial-heading"><div class="section-heading reveal"><span class="eyebrow"><span class="eyebrow-dot"></span> NOT JUST MY WORDS</span><h2>Good things happen when we build together.</h2><p>A few notes from the community. These sample testimonials are placeholders for verified learner stories.</p></div><div class="rating-note"><div class="stars">★★★★★</div><strong>Community-powered learning</strong><span>Real progress, shared together.</span></div></div><div class="testimonials-grid" id="testimonialsGrid"></div></div></section>
-
-    <section class="community-section container"><div class="community-card"><div class="community-glow"></div><div class="community-content"><span class="eyebrow"><i data-lucide="sparkles"></i> YOUR PEOPLE ARE HERE</span><h2>Make your next<br><span>big thing</span> happen.</h2><p>Join a community of curious developers sharing ideas, asking better questions and building what comes next.</p><div class="community-actions"><a class="button button-primary" href="https://discord.com" target="_blank" rel="noreferrer">Join the community <i data-lucide="arrow-up-right"></i></a><a class="button button-glass" href="mailto:hello@chaicode.com">Get the newsletter <i data-lucide="arrow-up-right"></i></a></div><div class="community-proof"><span><i data-lucide="check"></i> Helpful humans</span><span><i data-lucide="check"></i> Build in public</span><span><i data-lucide="check"></i> Keep getting better</span></div></div><div class="community-graphic"><div class="graphic-ring ring-one"></div><div class="graphic-ring ring-two"></div><div class="graphic-core"><i data-lucide="coffee"></i><span>CHAI<br>BREAK</span></div><span class="graphic-code code-one">{ learn: true }</span><span class="graphic-code code-two">while (curious) build();</span><span class="graphic-spark spark-one">✳</span><span class="graphic-spark spark-two">✳</span></div></div></section>
   </main>
 
-  <footer class="footer"><div class="container"><div class="footer-main"><div class="footer-brand-col"><a class="brand" href="#top"><span class="brand-mark">c<span>.</span></span><span>chai<span class="brand-muted">aur</span>code</span></a><p>Helping developers become confident builders, one cup of chai at a time.</p><div class="social-links"><a href="https://youtube.com" aria-label="YouTube"><i data-lucide="youtube"></i></a><a href="https://github.com" aria-label="GitHub"><i data-lucide="github"></i></a><a href="https://x.com" aria-label="X"><i data-lucide="message-circle"></i></a><a href="https://linkedin.com" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a><a href="https://instagram.com" aria-label="Instagram"><i data-lucide="instagram"></i></a></div></div><div class="footer-col"><b>EXPLORE</b><a href="#courses">Courses</a><a href="#cohort">Live cohorts</a><a href="#youtube">YouTube</a><a href="#freeapi">FreeAPI</a></div><div class="footer-col"><b>COMMUNITY</b><a href="https://discord.com">Discord</a><a href="#about">About Hitesh</a><a href="mailto:hello@chaicode.com">Newsletter</a><a href="https://github.com">Open source</a></div><div class="footer-col"><b>LET'S CONNECT</b><a href="https://linkedin.com">LinkedIn <i data-lucide="arrow-up-right"></i></a><a href="https://x.com">X / Twitter <i data-lucide="arrow-up-right"></i></a><a href="https://instagram.com">Instagram <i data-lucide="arrow-up-right"></i></a><a href="mailto:hello@chaicode.com">Say hello <i data-lucide="arrow-up-right"></i></a></div></div><div class="footer-bottom"><span>© <span id="year"></span> Chai aur Code. Made with <i data-lucide="heart"></i> and chai.</span><span class="mono">KEEP BUILDING. KEEP BREWING.</span><a href="#top">BACK TO TOP ↑</a></div></div></footer>
-</div>
-<script src="script.js"></script>
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-about"><a class="footer-brand" href="#"><span class="crest small-crest">UoK<small>1951</small></span><strong>University of Karachi</strong></a><p>A public research university committed to education, scholarship and service to society.</p><address>Main University Road,<br>Karachi - 75270, Pakistan</address><p><a href="tel:+922199210130">+92 21 9926 1300</a><br><a href="mailto:info@uok.edu.pk">info@uok.edu.pk</a></p></div>
+      <div><h3>Quick Links</h3><ul><li><a href="#quick-access">Admissions</a></li><li><a href="#careers">Careers</a></li><li><a href="#tenders">Tenders</a></li><li><a href="#rti">Right to Information</a></li><li><a href="#scholarships">Scholarships</a></li></ul></div>
+      <div><h3>Academic &amp; Research</h3><ul><li><a href="#library">Dr. Mahmud Husain Library</a></li><li><a href="#journals">Research Journals</a></li><li><a href="#hec">Higher Education Commission</a></li><li><a href="#qec">Quality Enhancement Cell</a></li><li><a href="#oric">ORIC</a></li></ul></div>
+      <div><h3>Connect With Us</h3><p>Follow university news and campus updates.</p><div class="social-links"><a href="#facebook" aria-label="Facebook">f</a><a href="#x" aria-label="X">𝕏</a><a href="#youtube" aria-label="YouTube">▶</a><a href="#linkedin" aria-label="LinkedIn">in</a></div><div class="map-placeholder"><span>⌖</span><b>University of Karachi</b><small>Main University Road, Karachi</small><a href="https://maps.google.com/?q=University+of+Karachi" target="_blank" rel="noopener">Open map ↗</a></div></div>
+    </div>
+    <div class="footer-bottom"><div class="container"><span>© <span id="year">2026</span> University of Karachi website concept. All rights reserved.</span><span><a href="#privacy">Privacy Policy</a><a href="#accessibility">Accessibility</a></span></div></div>
+  </footer>
+  <div class="prototype-note">Independent front-end concept • Not an official University of Karachi website</div>
+  <script src="script.js"></script>
 </body>
 </html>
